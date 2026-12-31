@@ -1,6 +1,6 @@
 {
   "name": "swingcarsdotnet",
-  "version": "0.5.22",
+  "version": "0.5.23",
   "description": "Swingcars (English)",
   "main": "app.js",
   "scripts": {
